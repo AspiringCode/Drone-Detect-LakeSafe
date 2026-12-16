@@ -2,7 +2,7 @@
 
 I used **OpenAI Codex** and **Anthropic Claude** as development assistants throughout
 this project. They helped me brainstorm, write specifications and task plans, generate
-and refactor backend and dashboard code, write tests, review the code for security
+and refactor backend (confined to running scripts for registration in supabase) and dashboard code, write tests, review the code for security
 issues, debug failures, and draft documentation. Some code started as AI-generated or
 AI-refactored work that I then reviewed, tested, and kept, changed, or rejected.
 
