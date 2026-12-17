@@ -1,6 +1,7 @@
 # **[Open LakeSafe — lakesafe.vercel.app](https://lakesafe.vercel.app)**
 
 **NOTE that this is an AI generated README, as are all of them in this project**
+
 LakeSafe is a web application for lake-safety stations to plan drone patrols,
 review possible detections, and publish lake updates for visitors. Built for the
 2026 Congressional App Challenge.
